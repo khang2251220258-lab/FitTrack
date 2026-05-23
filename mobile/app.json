@@ -1,0 +1,27 @@
+{
+    "expo": {
+        "name": "FitTrack",
+        "slug": "fittrack-mobile",
+        "scheme": "fittrack",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "light",
+        "splash": {
+            "backgroundColor": "#F7F7F8"
+        },
+        "plugins": [
+            [
+                "expo-router",
+                {
+                    "root": "./app"
+                }
+            ]
+        ],
+        "android": {
+            "package": "com.fittrack.mobile"
+        },
+        "ios": {
+            "bundleIdentifier": "com.fittrack.mobile"
+        }
+    }
+}
